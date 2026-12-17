@@ -3,7 +3,7 @@
 
 package:
   name: r-citation
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 21d6c817f39248b1b6b695c8f1b91dd252d2a52683b2b61c6186c30b7311778a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
